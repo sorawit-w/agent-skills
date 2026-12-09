@@ -5,6 +5,25 @@ All notable changes to this plugin are documented here.
 Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 versions follow [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [5.10.0] — 2026-12-09
+
+**`ghostwriter`** gains a comment-thread channel. Jira, PR and issue comments now get no greeting line, no sign-off block and no user name.
+
+### Added
+- **`ghostwriter`** — a "Jira / PR / issue comment" row in the channel × relationship table (`references/styles.md`): as long as the content needs, @-mention if needed, no greeting line, no sign-off; formality medium for clients and strangers.
+- **`ghostwriter`** — a rule under that table: comment threads never end with a sign-off block or the user's name ("Thanks," then a name, "Best,", "— <initials>"). A thank-you inside the sentence that asks for something ("Could you confirm the field name? Thanks!") is still fine.
+- **`ghostwriter`** — a matching ban-list item in `SKILL.md`, so the lint pass catches a sign-off in a comment reply.
+
+### Changed
+- **`ghostwriter`** — the rule holds over samples and over any style. The table intro, the "Reading the table" precedence line and the `SKILL.md` ban-list precedence line each name this one exception, so "samples win" no longer reads as covering it.
+- **`ghostwriter`** — workflow step 1 classifies "Jira-PR-issue comment" as a channel (was "PR comment"). The skill README lists the channel.
+
+### Why
+The table had rows for email, Slack/Teams, DM/text and LinkedIn, but none for comment threads. With no matching row, an agent fell back to the email row ("short sign-off") and ended Jira and PR replies with "Thanks," and the user's name on its own line. The tool already shows each comment's author, so the name line repeats it and turns a thread into a chain of letters. A signature is redundant there whatever the user's email habits are, which is why this rule beats voice samples.
+
+### Notes
+- The `description` (triggering surface) is unchanged, so the trigger fixture in `.eval/triggers/ghostwriter.json` was not re-run.
+
 ## [5.9.1] — 2026-10-21
 
 No skill in the repo recommends `ui-ux-pro-max` any more. 5.9.0 removed it from `team-composer` and `screenwright`; this patch finishes the job in the two skills that still pointed to it.
