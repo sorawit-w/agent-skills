@@ -62,7 +62,7 @@ Each preset follows the same schema. Free-form styles are interpreted into this 
 
 ## Channel × relationship defaults
 
-Cold-start table for when no sample covers the channel in play. **Samples always override this table.** Cells give: maximum length (hard cap) · greeting/sign-off norm · formality floor.
+Cold-start table for when no sample covers the channel in play. **Samples override this table, except for the comment-thread sign-off rule below the table.** Cells give: maximum length (hard cap) · greeting/sign-off norm · formality floor.
 
 | | Close coworker | Manager | Client | Stranger |
 |---|---|---|---|---|
@@ -70,8 +70,11 @@ Cold-start table for when no sample covers the channel in play. **Samples always
 | **Slack / Teams** | 1–2 lines · no greeting, no sign-off | 1–3 lines · optional "hey" · no sign-off | 2–4 lines · light greeting · formality medium | 2–4 lines · greeting · formality medium-high |
 | **DM / text** | 1–2 lines · nothing ceremonial | 1–2 lines · nothing ceremonial | rare channel; mirror their last message | rare channel; mirror their last message |
 | **LinkedIn** | 2–3 sentences · first-name greeting | 2–3 sentences · first-name greeting | 2–4 sentences · greeting · formality medium-high | 2–4 sentences · greeting, no flattery opener · formality medium-high |
+| **Jira / PR / issue comment** | as long as the content needs · @-mention if needed, no greeting line · no sign-off | as long as the content needs · @-mention if needed, no greeting line · no sign-off | as long as the content needs · @-mention if needed, no greeting line · no sign-off · formality medium | as long as the content needs · @-mention if needed, no greeting line · no sign-off · formality medium |
 
-Reading the table: pick the channel row and relationship column. The cell's length is a **hard cap** (shorter is always fine; never add sentences to reach it), its formality is a **floor** (don't get more casual than the cell, unless samples say otherwise), and the greeting/sign-off norm is the default ceremony. Apply the resolved style on top — register changes, the length cap doesn't. Conflicts resolve in this order: samples > explicit style > this table.
+**Comment threads never end with a sign-off block or the user's name** ("Thanks," then a name on its own line, "Best,", "— <initials>"). The tool (Jira, GitHub and the like) already shows who wrote each comment, and a signature turns a thread into a chain of letters. This rule holds over samples and over any style. A thank-you inside the sentence that asks for something ("Could you confirm the field name? Thanks!") is fine.
+
+Reading the table: pick the channel row and relationship column. The cell's length is a **hard cap** (shorter is always fine; never add sentences to reach it), its formality is a **floor** (don't get more casual than the cell, unless samples say otherwise), and the greeting/sign-off norm is the default ceremony. Apply the resolved style on top — register changes, the length cap doesn't. Conflicts resolve in this order: samples > explicit style > this table. The one exception is the comment-thread sign-off rule above, which no sample or style overrides.
 
 ---
 

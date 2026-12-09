@@ -44,7 +44,7 @@ Two hard rules frame everything below:
 
 ## Workflow
 
-1. **Classify.** Channel (email / Slack-Teams / DM / LinkedIn / text / PR comment) + relationship (close coworker / manager / client / stranger) + intent (ask, decline, follow up, deliver bad news, …). Ask **one** clarifying question only if channel or recipient is genuinely ambiguous, or a load-bearing fact is missing (e.g., the reason for a decline). Otherwise proceed.
+1. **Classify.** Channel (email / Slack-Teams / DM / LinkedIn / text / Jira-PR-issue comment) + relationship (close coworker / manager / client / stranger) + intent (ask, decline, follow up, deliver bad news, …). Ask **one** clarifying question only if channel or recipient is genuinely ambiguous, or a load-bearing fact is missing (e.g., the reason for a decline). Otherwise proceed.
 2. **Resolve the voice** (see Voice resolution). Mimic the resolved voice's rhythm, greeting and sign-off habits, sentence-length distribution, and emoji usage — not its content.
 3. **Resolve the style** if a `style` argument or styled request is present (see Style resolution).
 4. **Draft at human length.** Real replies are short. With no samples, the channel × relationship defaults table in [references/styles.md](references/styles.md) is a hard cap, not a suggestion — a Slack message fits in 4 short lines regardless of style; soften with word choice, never by adding sentences.
@@ -97,7 +97,7 @@ If the user explicitly asks for default AI style — "polished", "structured", "
 
 ## Ban list (lint rules)
 
-Default AI tells to lint out of every draft. **Precedence: observed sample habits > ban list > style defaults.** If the user's real samples use em-dashes or sign off "Hope this helps!", keep their habit — sanding off a real habit produces "AI trying to sound human", which is its own tell. Habits override only what is *observed in samples*; with no samples, the full list applies.
+Default AI tells to lint out of every draft. **Precedence: observed sample habits > ban list > style defaults.** If the user's real samples use em-dashes or sign off "Hope this helps!", keep their habit — sanding off a real habit produces "AI trying to sound human", which is its own tell. Habits override only what is *observed in samples*; with no samples, the full list applies. One exception holds over samples: a comment-thread reply (Jira, PR, issue) never ends with a sign-off block or the user's name (see the rule under the channel table in [references/styles.md](references/styles.md)).
 
 **Typography / structure**
 - Em-dashes — use commas, parentheses, or restructure
@@ -116,6 +116,7 @@ Default AI tells to lint out of every draft. **Precedence: observed sample habit
 - Over-explaining context the recipient already has
 - Restating the recipient's question back to them
 - Identical politeness regardless of relationship — close coworkers get shorthand, not ceremony
+- A sign-off block or the user's name at the end of a comment-thread reply ("Thanks," then a name) — the tool already shows the author; a thank-you inside the ask is fine
 
 **Allowed (encouraged) imperfections:** contractions, sentence fragments, starting with "And"/"But", trailing thoughts, lowercase in casual channels if samples show it. Imperfections weigh heavier in casual channels (Slack/DM) than email — a flawless Slack message reads as AI even with zero banned words.
 

@@ -20,7 +20,7 @@ LLM drafts of personal messages are recognizable on sight: em-dashes, "I hope th
 - Lints every draft against a ban list of AI tells (typography, phrasing, tone) — and **your observed habits override the ban list**: if your real emails say "Hope this helps!", that stays
 - Resolves an optional `style` argument: six shipped presets (`formal`, `friend`, `direct`, `diplomatic`, `storybook`, `eli5`) plus free-form descriptors ("warm but firm") interpreted in place — and lets you save recurring free-form styles as your own named presets
 - Derives the message's topic and facts from context (your prompt, the active conversation, a pasted thread) — never invents reasons, excuses, or commitments
-- Matches channel norms: a Slack reply is one or two lines, an email to a stranger gets a real greeting, and flawless punctuation in a casual DM is treated as the tell it is
+- Matches channel norms: a Slack reply is one or two lines, an email to a stranger gets a real greeting, a Jira or PR comment never ends with a sign-off or your name, and flawless punctuation in a casual DM is treated as the tell it is
 - Outputs exactly one draft, ready to copy — no preamble, no options list
 
 ## What it doesn't do
@@ -94,7 +94,7 @@ Then: paste 2–3 of your real messages when the skill offers calibration (or co
 
 ## Status and scope
 
-v1 (plugin 4.10.0). English messages; non-English sample support is parked for v2. Channels: email, Slack/Teams, DM/text, LinkedIn, conversational GitHub comments. The ban list is a maintained snapshot — AI-tell vocabulary drifts, and the list should drift with it.
+v1 (plugin 4.10.0). English messages; non-English sample support is parked for v2. Channels: email, Slack/Teams, DM/text, LinkedIn, conversational Jira / PR / issue comments (no sign-off: the tool already shows the author). The ban list is a maintained snapshot — AI-tell vocabulary drifts, and the list should drift with it.
 
 ## Contributions
 

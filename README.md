@@ -300,7 +300,7 @@ These aren't rules for contributors — they're the taste I'm trying to keep on 
 
 ## Status
 
-**Current release: `5.9.1`.** No skill in the repo recommends `ui-ux-pro-max` any more: **`tech-stack-recommendations`**' styling guide and the **`i18n`** pairing now point to the same design-skill split as `team-composer` (impeccable makes the change, taste-skill checks it read-only, screenwright verifies the render in its read-only mode V). See [CHANGELOG.md](CHANGELOG.md) for the full history.
+**Current release: `5.10.0`.** **`ghostwriter`** gains a comment-thread channel: Jira, PR and issue comments get no greeting line, no sign-off block and no user name, because the tool already shows the author. This rule holds over voice samples. See [CHANGELOG.md](CHANGELOG.md) for the full history.
 
 - **Primary target agent** — Claude (Claude Code, Cowork). Triggering and depth are tuned for Claude first.
 - **Other agents** — skills also load on OpenAI Codex (and other `SKILL.md` consumers); `description` fields satisfy Codex's 1024-byte frontmatter limit, enforced by `scripts/check-skill-compat.py`.
